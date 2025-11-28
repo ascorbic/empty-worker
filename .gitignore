@@ -141,5 +141,6 @@ vite.config.ts.timestamp-*
 # Wrangler
 .wrangler/
 
-# Cloudflared binary
+# Cloudflared binaries
 cloudflared
+cloudflared-proxy
